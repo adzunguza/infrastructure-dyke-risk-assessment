@@ -2,7 +2,7 @@
 
 **Engineering | Geospatial Analysis | Construction Monitoring | Technical Decision Support**
 
-![Completed Protective Infrastructure](final result.JPG)
+![Completed Protective Infrastructure](final%20result.JPG)
 
 ## 1. Project Overview
 
