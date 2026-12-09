@@ -2,6 +2,8 @@
 
 **Engineering | Geospatial Analysis | Construction Monitoring | Technical Decision Support**
 
+![Completed Protective Infrastructure](final result.JPG)
+
 ## 1. Project Overview
 
 This case study presents an integrated engineering approach to assessing risks affecting protective infrastructure and supporting the planning, implementation and monitoring of improvement works.
